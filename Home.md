@@ -1,1 +1,1 @@
-Hey there! In an effort to make our docs prettier and more streamlined, we have moved them to GitBook. You can check out the client app docs [here](https://docs.bluebubbles.app/bluebubbles-helper-bundle/)!
+Hey there! In an effort to make our docs prettier and more streamlined, we have moved them to GitBook. You can check out the helper bundle docs [here](https://docs.bluebubbles.app/bluebubbles-helper-bundle/)!
